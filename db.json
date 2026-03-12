@@ -1,0 +1,165 @@
+{
+  "usuarios": [
+    {
+      "id": "1",
+      "nombre": "Admin",
+      "apellido": "Pollería",
+      "rol": "admin",
+      "email": "admin@deli.com",
+      "numDoc": "00000000",
+      "tipoDoc": "DNI",
+      "password": "admin"
+    },
+    {
+      "id": "434e",
+      "nombre": "Luis",
+      "apellido": "Murayari",
+      "email": "luis@com",
+      "numDoc": "",
+      "password": "0306",
+      "rol": "empleado",
+      "creadoPorAdmin": true
+    }
+  ],
+  "clientes": [
+    {
+      "id": "8c49",
+      "nombre": "Diana",
+      "apellido": "Espinoza",
+      "tipoDoc": "DNI",
+      "numDoc": "72560757",
+      "email": "diana@com",
+      "password": "0325",
+      "rol": "cliente"
+    }
+  ],
+  "reservas": [
+    {
+      "id": "d928",
+      "nombre": "Diana Espinoza",
+      "numDoc": "72560757",
+      "fecha": "2026-03-10",
+      "hora": "12:00",
+      "personas": "2",
+      "duracion": 1.5,
+      "idMesa": 1,
+      "estado": "Confirmada",
+      "usuarioEmail": "diana@com"
+    }
+  ],
+  "pedidos": [
+    {
+      "id": "b960",
+      "nombre": "Diana",
+      "telefono": "919723937",
+      "direccion": "Mi Perú",
+      "referencia": "costado del tanque de agua",
+      "metodoPago": "Efectivo",
+      "productos": [
+        {
+          "id": "102",
+          "categoria": "brasas",
+          "nombre": "1/2 Pollo a la Brasa",
+          "precio": 35,
+          "desc": "Medio pollo con papas crujientes y cremas.",
+          "img": "/img/menu/medio-pollo.jpg"
+        }
+      ],
+      "total": 35,
+      "fecha": "8/3/2026",
+      "estado": "Pendiente",
+      "usuarioEmail": "diana@com"
+    }
+  ],
+  "menu": [
+    {
+      "id": "101",
+      "categoria": "brasas",
+      "nombre": "1 Pollo a la Brasa",
+      "precio": 65,
+      "desc": "Acompañado de papas fritas y ensalada fresca.",
+      "img": "/img/menu/pollo-entero.jpg"
+    },
+    {
+      "id": "102",
+      "categoria": "brasas",
+      "nombre": "1/2 Pollo a la Brasa",
+      "precio": 35,
+      "desc": "Medio pollo con papas crujientes y cremas.",
+      "img": "/img/menu/medio-pollo.jpg"
+    },
+    {
+      "id": "103",
+      "categoria": "brasas",
+      "nombre": "1/4 Pollo a la Brasa",
+      "precio": 19.5,
+      "desc": "La porción perfecta para tu antojo.",
+      "img": "/img/menu/cuarto-pollo.jpg"
+    },
+    {
+      "id": "104",
+      "categoria": "brasas",
+      "nombre": "Mostrito D' Elí",
+      "precio": 12,
+      "desc": "1/4 de pollo + Arroz chaufa + Papas fritas.",
+      "img": "/img/menu/mostrito.jpg"
+    },
+    {
+      "id": "201",
+      "categoria": "parrillas",
+      "nombre": "Anticuchos (2 palos)",
+      "precio": 15,
+      "desc": "Corazón de res macerado en ají panca.",
+      "img": "/img/menu/anticuchos.jpg"
+    },
+    {
+      "id": "202",
+      "categoria": "parrillas",
+      "nombre": "Parrilla Familiar",
+      "precio": 30,
+      "desc": "Pollo, chuleta, anticuchos y guarniciones.",
+      "img": "/img/menu/parrilla.jpg"
+    },
+    {
+      "id": "301",
+      "categoria": "ensaladas",
+      "nombre": "Ensalada Rusa",
+      "precio": 15,
+      "desc": "Beterraga, zanahoria, papa y mayonesa.",
+      "img": "/img/menu/ensalada-rusa.jpg"
+    },
+    {
+      "id": "302",
+      "categoria": "ensaladas",
+      "nombre": "Ensalada de palta",
+      "precio": 10,
+      "desc": "Palta, zanahoria y brócoli al vapor.",
+      "img": "/img/menu/ensalada-palta.jpg"
+    },
+    {
+      "id": "401",
+      "categoria": "bebidas",
+      "nombre": "Inca Kola 1.5L",
+      "precio": 12,
+      "desc": "La bebida de sabor nacional.",
+      "img": "/img/menu/inca-kola.jpg"
+    },
+    {
+      "id": "402",
+      "categoria": "bebidas",
+      "nombre": "Chicha Morada Jarra",
+      "precio": 3,
+      "desc": "Maíz morado natural con toque de limón.",
+      "img": "/img/menu/chicha-morada.jpg"
+    },
+    {
+      "id": "1773313175645",
+      "nombre": "Aguajina",
+      "categoria": "bebidas",
+      "precio": 5,
+      "desc": "Aguaje fresco de la selva peruana",
+      "img": "img/menu/aguajina.jpg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

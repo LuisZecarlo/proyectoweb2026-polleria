@@ -1,0 +1,20 @@
+{
+  "brasas": [
+    { "id": 101, "nombre": "1 Pollo a la Brasa", "precio": 65.0, "desc": "Acompañado de papas fritas y ensalada fresca.", "img": "/img/menu/pollo-entero.jpg" },
+    { "id": 102, "nombre": "1/2 Pollo a la Brasa", "precio": 35.0, "desc": "Medio pollo con papas crujientes y cremas.", "img": "/img/menu/medio-pollo.jpg" },
+    { "id": 103, "nombre": "1/4 Pollo a la Brasa", "precio": 19.5, "desc": "La porción perfecta para tu antojo.", "img": "/img/menu/cuarto-pollo.jpg" },
+    { "id": 104, "nombre": "Mostrito D' Elí", "precio": 24.0, "desc": "1/4 de pollo + Arroz chaufa + Papas fritas.", "img": "/img/menu/mostrito.jpg" }
+  ],
+  "parrillas": [
+    { "id": 201, "nombre": "Anticuchos (2 palos)", "precio": 22.0, "desc": "Corazón de res macerado en ají panca.", "img": "/img/menu/anticuchos.jpg" },
+    { "id": 202, "nombre": "Parrilla Familiar", "precio": 95.0, "desc": "Pollo, chuleta, anticuchos y guarniciones.", "img": "/img/menu/parrilla.jpg" }
+  ],
+  "ensaladas": [
+    { "id": 301, "nombre": "Ensalada Rusa", "precio": 15.0, "desc": "Beterraga, zanahoria, papa y mayonesa.", "img": "/img/menu/ensalada-rusa.jpg" },
+    { "id": 302, "nombre": "Ensalada Cocida", "precio": 12.0, "desc": "Vainita, zanahoria y brócoli al vapor.", "img": "/img/menu/ensalada-cocida.jpg" }
+  ],
+  "bebidas": [
+    { "id": 401, "nombre": "Inca Kola 1.5L", "precio": 12.0, "desc": "La bebida de sabor nacional.", "img": "/img/menu/inca-kola.jpg" },
+    { "id": 402, "nombre": "Chicha Morada Jarra", "precio": 15.0, "desc": "Maíz morado natural con toque de limón.", "img": "/img/menu/chicha.jpg" }
+  ]
+}

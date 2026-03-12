@@ -1,0 +1,12 @@
+[
+  {
+    "id": "1",
+    "nombre": "Admin",
+    "apellido": "Pollería",
+    "rol": "admin",
+    "email": "admin@deli.com",
+    "numDoc": "00000000",
+    "tipoDoc": "DNI",
+    "password": "admin"
+  }
+]
