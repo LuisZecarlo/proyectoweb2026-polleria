@@ -9,7 +9,7 @@ const HeroBanner = () => {
       style={{
         backgroundImage: "linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('/img/banner-publicidad.jpg')",
         width: '100%',
-        aspectRatio: '1078 / 708', /* Mantiene la proporción exacta de tu imagen */
+        aspectRatio: '1078 / 708', /* Mantiene la proporción exacta de la imagen */
         maxHeight: '85vh', /* Evita que en pantallas muy anchas el banner sea demasiado alto */
         backgroundSize: '100% 100%', /* Fuerza a que se vea la imagen completa */
         backgroundPosition: 'center',

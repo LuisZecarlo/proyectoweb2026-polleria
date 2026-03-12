@@ -35,8 +35,8 @@ const PedidosPage = () => {
             <Card.Body className="p-4">
               {carrito.length === 0 ? (
                 <div className="text-center py-4">
-                   <p className="text-secondary opacity-75 mb-4">Tu carrito está vacío.</p>
-                   <Button variant="outline-primary" className="rounded-pill" onClick={() => navigate('/menu')}>Ver Menú</Button>
+                  <p className="text-secondary opacity-75 mb-4">Tu carrito está vacío.</p>
+                  <Button variant="outline-primary" className="rounded-pill" onClick={() => navigate('/menu')}>Ver Menú</Button>
                 </div>
               ) : (
                 <>
@@ -45,8 +45,8 @@ const PedidosPage = () => {
                       <ListGroup.Item key={index} className="d-flex justify-content-between align-items-center px-0 bg-transparent text-body">
                         <span className="fw-bold">{item.nombre}</span>
                         <div className="d-flex align-items-center gap-2">
-                           <span>S/ {item.precio.toFixed(2)}</span>
-                           <Button variant="link" className="text-primary p-0" onClick={() => eliminarDelCarrito(index)}>❌</Button>
+                          <span>S/ {item.precio.toFixed(2)}</span>
+                          <Button variant="link" className="text-primary p-0" onClick={() => eliminarDelCarrito(index)}>❌</Button>
                         </div>
                       </ListGroup.Item>
                     ))}

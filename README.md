@@ -1,82 +1,84 @@
-# 🍗 Pollería D' Elí - Sistema de Gestión de Reservas e Inventario (React + POO)
+# Pollería D' Elí - Sistema de Gestión de Reservas e Inventario
 
-Proyecto desarrollado para la **Escuela de Tecnología**, enfocado en la automatización de procesos de reserva de mesas y gestión de personal para un restaurante.
-
----
-
-## 📋 Configuración del Entorno de Desarrollo (Requisitos)
-
-Antes de ejecutar la aplicación, asegúrese de tener instalado en su sistema:
-- **Node.js**: Versión 18.0 o superior ([Descargar aquí](https://nodejs.org/)).
-- **NPM**: Gestor de paquetes (incluido con Node.js).
-- **Git**: Para el control de versiones local y remoto.
+Proyecto desarrollado para la Escuela de Tecnología, orientado a la automatización de procesos operativos en un establecimiento de comida rápida. El sistema integra la gestión de reservas de mesas, administración de catálogo de productos y control de acceso de personal.
 
 ---
 
-## 🚀 Pasos para Instalar y Ejecutar la Aplicación
+## Configuración del Entorno de Desarrollo
 
-### 1. Clonar el repositorio
-Desde su terminal (bash, powershell o CMD), ejecute:
+Para la correcta ejecución del sistema en un entorno local, se requiere el cumplimiento de los siguientes requisitos técnicos:
+
+- **Node.js**: Versión 25.2.0.
+- **NPM**: Gestor de paquetes oficial de Node.js.
+- **Git**: Sistema de control de versiones.
+
+---
+
+## Guía de Instalación y Ejecución
+
+### 1. Clonación del Repositorio
+Para obtener una copia local del proyecto, ejecute el siguiente comando en su terminal:
 ```bash
-git clone https://github.com/TU_USUARIO/proyectoweb2026-polleria.git
+git clone https://github.com/LuisZecarlo/proyectoweb2026-polleria.git
 cd proyectoweb2026
 ```
 
-### 2. Instalar dependencias del proyecto
-Este paso descargará todas las librerías necesarias (React, Bootstrap, etc.) listadas en el `package.json`:
+### 2. Instalación de Dependencias
+Descargue los módulos necesarios especificados en el archivo de configuración package.json:
 ```bash
 npm install
 ```
 
-### 3. Iniciar el Servidor de Datos (Backend Simulado)
-La aplicación utiliza un servidor simulado con `json-server` para la persistencia de datos (usuarios, menú, reservas). **Debe mantener esta terminal abierta**:
+### 3. Despliegue del Servidor de Datos (Backend)
+El sistema emplea json-server para la persistencia de datos. Inicie el servicio con el siguiente comando:
 ```bash
 npm run backend
 ```
-> *El servidor de datos se ejecutará en http://localhost:4000*
+*Nota: El servicio de datos operará en el puerto 4000.*
 
-### 4. Iniciar la Aplicación React (Frontend)
-Abra una **segunda terminal** en la misma carpeta y ejecute:
+### 4. Ejecución de la Aplicación (Frontend)
+Inicie el servidor de desarrollo de React en una terminal independiente:
 ```bash
 npm start
 ```
-> *La aplicación se abrirá automáticamente en http://localhost:3000*
+*Nota: La interfaz de usuario estará disponible en el puerto 3000.*
 
 ---
 
-## 🧪 Pasos para Probar la Aplicación
+## Protocolos de Prueba del Sistema
 
-### A. Prueba de Usuario (Cliente)
-1.  Navegue a la sección **"Carta"** para visualizar el menú dinámico.
-2.  Agregue platos al carrito de compras.
-3.  Vaya a **"Reservas"** y elija una mesa en el mapa interactivo. El sistema validará que no haya conflictos de horario.
+### Validación de Usuario Cliente
+- Acceso al catálogo dinámico para la visualización de productos y precios.
+- Selección de productos y gestión del carrito de compras.
+- Registro de reserva de mesa mediante interfaz interactiva, con validación automática de disponibilidad horaria.
 
-### B. Prueba de Administrador (Dashboard)
-1.  Inicie sesión con las credenciales de administrador (revisar `db.json` o usar `admin@deli.com` / `admin123`).
-2.  Acceda al **"Panel de Control"**.
-3.  **Gestión de Personal:** Intente editar o eliminar un empleado. El sistema validará la acción mediante el **Protocolo de Seguridad POO**.
-
----
-
-## 🏛️ Arquitectura y Tecnologías Aplicadas
-
-- **React 18/19**: Uso de **Hooks** (`useState`, `useEffect`, `useCallback`) y **Context API** para el manejo de estado global.
-- **POO (Programación Orientada a Objetos)**: Implementación de clases con **Herencia** y **Polimorfismo** para el control de permisos de seguridad (`src/Utils/SecurityModel.js`).
-- **Persistencia REST**: Comunicación asíncrona mediante `Fetch API` con un backend basado en JSON.
-- **Diseño Responsive**: Interfaz adaptativa construida con **React-Bootstrap** para dispositivos móviles y escritorio.
+### Validación de Administración
+- Autenticación mediante credenciales de administrador (referencia en db.json).
+- Acceso al panel de control centralizado.
+- Gestión de personal: Pruebas de edición y eliminación de registros protegidas mediante el protocolo de seguridad POO.
 
 ---
 
-## 🛠️ Estructura del Proyecto
+## Arquitectura y Tecnologías Implementadas
+
+- **Librería Base**: React.
+- **Gestión de Estado**: Hooks (useState, useEffect, useCallback) y Context API.
+- **Seguridad y Lógica de Negocio**: Implementación de Programación Orientada a Objetos (POO) con estructuras de Herencia y Polimorfismo para el control de permisos (src/Utils/SecurityModel.js).
+- **Interfaz de Usuario**: Diseño adaptativo (Responsive Design) basado en el framework React-Bootstrap.
+- **Persistencia**: Comunicación asíncrona vía Fetch API con servidor REST local.
+
+---
+
+## Estructura de Directorios
 
 ```text
 src/
-├── Components/    # Componentes de interfaz (Dashboard, Menu, Reservas)
-├── Context/       # GlobalContext para estado compartido
-├── Utils/         # Lógica de seguridad (POO) y validación de reservas
-├── Data/          # Archivos de respaldo locales
-└── App.js         # Enrutamiento principal
+├── Components/    # Módulos de interfaz de usuario
+├── Context/       # Gestión del estado global
+├── Utils/         # Lógica de seguridad POO y utilitarios
+├── Data/          # Copias de seguridad de datos
+└── App.js         # Configuración de rutas principales
 ```
 
 ---
-**Nota para el docente:** Este proyecto incluye permisos de lectura públicos en GitHub para facilitar la evaluación del código fuente y la documentación técnica.
+
