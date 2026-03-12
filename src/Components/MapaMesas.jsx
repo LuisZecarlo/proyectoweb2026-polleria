@@ -13,7 +13,7 @@ const MapaMesas = ({ consulta, mesaSeleccionada, alSeleccionarMesa, numPersonas 
   ];
 
   return (
-    <div className="card p-4 shadow-sm border-0 rounded-4 h-100 bg-body">
+    <div className="card p-4 shadow-lg border border-primary border-opacity-10 rounded-4 h-100 bg-body hover-lift">
       <h4 className="fw-bold mb-2 text-body" style={{ fontFamily: 'Oswald' }}>🪑 PLANO DE MESAS</h4>
       <p className="small text-secondary opacity-75 mb-4">Mostrando disponibilidad para las {consulta.hora || '--:--'} ({consulta.duracion}h de estancia).</p>
       

@@ -39,3 +39,13 @@ h1, h2, h3, h4, .navbar-brand {
   background: var(--primary-color);
   border-radius: 10px;
 }
+
+/* --- Efectos Visuales --- */
+.hover-lift {
+  transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.hover-lift:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 1rem 3rem rgba(0,0,0,0.15) !important;
+}

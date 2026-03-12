@@ -55,7 +55,7 @@ const FormularioReserva = ({ alAgregarReserva, mesaSeleccionada, onCambioConsult
   };
 
   return (
-    <div className="card p-4 shadow-sm border-0 rounded-4 mb-4 bg-body">
+    <div className="card p-4 shadow-lg border border-primary border-opacity-10 rounded-4 mb-4 bg-body hover-lift">
       <h3 className="fw-bold text-primary mb-4" style={{ fontFamily: 'Oswald' }}>📝 RESERVAR MESA</h3>
       <Form onSubmit={enviarFormulario}>
         <div className="row">
